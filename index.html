@@ -1,60 +1,60 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="My New Leaf, A personal 2027 life planner."><title>My New Leaf · 2027</title><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="bramble-library.css"><link rel="stylesheet" href="resident-study.css"><style id="home-refresh">
-/* My New Leaf — 2027 personal stationery. Home and access screen only. */
-body{background:#f6eee7;background-image:radial-gradient(#c8a6a12b 1px,transparent 1px);background-size:12px 12px}
-.private-masthead{background:#fffaf3;border-color:#e4cfbf;color:#702d43}
-.private-brand>span{color:#923d55}
-.private-tag button{background:#702d43;color:#fff7ed;border-color:#702d43;margin-left:.6rem}
-.private-footer{color:#79525c}
-#planner-access{width:min(calc(100% - 2rem),32rem);margin:clamp(2rem,8vw,6rem) auto;position:relative;padding:clamp(1.6rem,5vw,3rem);text-align:center;background:#fffaf1;color:#58323e;border:1px solid #dec5b5;border-radius:8px 16px 16px 8px;box-shadow:7px 8px 0 #e7d3c6,0 20px 70px #743b4020}
-#planner-access:before{content:"❦   ·   2027 PERSONAL EDITION   ·   ❦";display:block;letter-spacing:.17em;font-size:.68rem;font-weight:700;color:#88384c;margin-bottom:1.2rem}
-#planner-access h2{font:italic clamp(2.6rem,6vw,4.15rem)/1 Georgia,serif;letter-spacing:-.055em;color:#702d43}
+/* My New Leaf — 2027 pink personal stationery. Home and access screen. */
+body{background:#fbeaf3;background-image:radial-gradient(#d9a0c42b 1px,transparent 1px);background-size:12px 12px}
+.private-masthead{background:#fff7fc;border-color:#edc9df;color:#973b70}
+.private-brand>span{color:#ba6194}
+.private-tag button{background:#973b70;color:#fff5fb;border-color:#973b70;margin-left:.6rem}
+.private-footer{color:#985c81}
+#planner-access{width:min(calc(100% - 2rem),32rem);margin:clamp(2rem,8vw,6rem) auto;position:relative;padding:clamp(1.6rem,5vw,3rem);text-align:center;background:#fff7fc;color:#743853;border:1px solid #ebc7db;border-radius:8px 16px 16px 8px;box-shadow:7px 8px 0 #f5d6e8,0 20px 70px #a24b8120}
+#planner-access:before{content:"❦   ·   2027 PERSONAL EDITION   ·   ❦";display:block;letter-spacing:.17em;font-size:.68rem;font-weight:700;color:#aa4e80;margin-bottom:1.2rem}
+#planner-access h2{font:italic clamp(2.6rem,6vw,4.15rem)/1 Georgia,serif;letter-spacing:-.055em;color:#973b70}
 #planner-access p{font-size:.92rem}
-#planner-access p:last-child{border-top:1px dashed #d9bdad;padding-top:1rem;font-size:.78rem;color:#765a5e;margin-top:1.4rem}
+#planner-access p:last-child{border-top:1px dashed #e7b6d2;padding-top:1rem;font-size:.78rem;color:#865573;margin-top:1.4rem}
 #planner-access[hidden],#planner-app[hidden],#planner-code-form[hidden],#planner-auth-links[hidden],#planner-lock[hidden]{display:none!important}
 #planner-code-form{display:grid;justify-items:center;gap:.65rem}
 #planner-code-form label{width:min(100%,12rem);margin:0;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-#planner-code{margin-top:.5rem;text-align:center;letter-spacing:.55em;border-color:#bf9a9c;background:#fffdf8;padding:.78rem}
-#planner-access button{background:#742f45;border-color:#742f45;color:#fffaf0;border-radius:.35rem;padding:.7rem 1.45rem}
+#planner-code{margin-top:.5rem;text-align:center;letter-spacing:.55em;border-color:#cd97bc;background:#fffaff;padding:.78rem}
+#planner-access button{background:#9d3f77;border-color:#9d3f77;color:#fff5fc;border-radius:.35rem;padding:.7rem 1.45rem}
 #planner-auth-links a{text-decoration:underline}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])){--home-rose:#792e46;--home-border:#e6d0bf;--home-tint:#fff5e9;max-width:94rem;width:calc(100% - 2rem);margin:1rem auto 2rem;transform:none;padding:clamp(.6rem,1.6vw,1.5rem);background:#fff8ed;border:1px solid #dfc6b3;border-radius:.5rem;box-shadow:0 7px 30px #6c3b3c14}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-cover{background:repeating-linear-gradient(90deg,#fff0 0 3px,#fff1 3px 4px),linear-gradient(105deg,#672537,#863e51);border:1px solid #6c293c;border-radius:.4rem .7rem .7rem .4rem;min-height:0;padding:1.1rem clamp(1.15rem,3vw,2.2rem);color:#fff5df;box-shadow:0 4px 0 #c49b8b}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-cover h2{font:italic clamp(2.1rem,4.2vw,3.6rem)/1 Georgia,serif;color:#fff8e8;margin:.3rem 0 .4rem;text-shadow:none;letter-spacing:-.055em}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-cover p{color:#f3d9c7;font:italic .95rem Georgia,serif}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-cover-seal{background:transparent;color:#fff0d4;width:4.2rem;border:1px solid #e5c5a5;font-size:1.8rem}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])){--home-rose:#a03e76;--home-border:#efd1e3;--home-tint:#fff0fa;max-width:94rem;width:calc(100% - 2rem);margin:1rem auto 2rem;transform:none;padding:clamp(.6rem,1.6vw,1.5rem);background:#fff3fb;border:1px solid #edc4dd;border-radius:.5rem;box-shadow:0 7px 30px #a34b8114}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-cover{background:repeating-linear-gradient(90deg,#fff0 0 3px,#fff1 3px 4px),linear-gradient(105deg,#a13973,#c06399);border:1px solid #a3407b;border-radius:.4rem .7rem .7rem .4rem;min-height:0;padding:1.1rem clamp(1.15rem,3vw,2.2rem);color:#fff4fa;box-shadow:0 4px 0 #d7a1c3}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-cover h2{font:italic clamp(2.1rem,4.2vw,3.6rem)/1 Georgia,serif;color:#fff8fd;margin:.3rem 0 .4rem;text-shadow:none;letter-spacing:-.055em}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-cover p{color:#fff0f9;font:italic .95rem Georgia,serif}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-cover-seal{background:transparent;color:#fff0f8;width:4.2rem;border:1px solid #f1cbe4;font-size:1.8rem}
 body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-spread{grid-template-columns:minmax(10.5rem,13.4rem) minmax(0,1fr);gap:1rem;align-items:start}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-side{background:#f1ded0;border-color:#dbbeab;border-radius:.35rem .85rem .85rem .35rem;box-shadow:3px 4px 0 #e5cdbd;padding:.8rem}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-resident{background:#fff8ed;border-color:#dfc1ad}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-tabs details>summary{background:#f9eee1;color:#702d43;border-color:#d8b9a7}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-subnav button{background:#fffaf2;color:#6d3945;border-color:#e9d4c5;white-space:normal}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-subnav button.active{background:#782e43;color:#fff8ee;border-color:#782e43}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-main{background:#fffcf5;border:1px solid #e4cdb9;border-radius:.35rem .7rem .7rem .35rem;box-shadow:4px 5px 0 #eee0d1,7px 8px 0 #e3cbb7;padding:clamp(.9rem,2.5vw,1.8rem)}
-body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-paper-top{background:transparent;color:#895563;border-color:#e2c6b3;padding:.1rem 0 .65rem}
-body #new-leaf [data-panel="leaf-home"]{color:#51323a;--home-border:#e6d0bf}
-body #new-leaf [data-panel="leaf-home"] .leaf-welcome{min-height:13rem;display:flex;gap:1rem;padding:clamp(1.15rem,3vw,2rem);background:repeating-linear-gradient(90deg,#e5c2b53d 0 1px,transparent 1px 18px),linear-gradient(125deg,#edd3cb,#f9ece0);border:1px solid #dfbcb1;border-radius:.4rem .75rem .75rem .4rem}
-body #new-leaf [data-panel="leaf-home"] .leaf-welcome-letter{position:relative;flex:1 1 auto;max-width:75%;background:#fffaf1;box-shadow:3px 4px 0 #ccaaa5,0 8px 18px #7c3b4021;border:1px solid #e5c7b6;border-radius:.15rem;padding:1.2rem clamp(.8rem,3vw,1.7rem)}
-body #new-leaf [data-panel="leaf-home"] .leaf-welcome-letter:before{content:"A LETTER TO MY FUTURE SELF";display:block;margin-bottom:.5rem;color:#95616a;letter-spacing:.15em;font:700 .65rem/1.4 system-ui,sans-serif}
-body #new-leaf [data-panel="leaf-home"] .leaf-welcome-letter:after{content:"";position:absolute;top:-.48rem;left:40%;width:3.5rem;height:1.12rem;background:#d7ad9ab3;transform:rotate(-5deg);pointer-events:none}
-body #new-leaf [data-panel="leaf-home"] #leaf-greeting{font:italic clamp(1.3rem,2.5vw,2.35rem)/1.1 Georgia,serif;color:#8a4858}
-body #new-leaf [data-panel="leaf-home"] #leaf-greeting-name{font:400 clamp(1.8rem,4vw,3.4rem)/1.07 Georgia,serif;color:#702d43;letter-spacing:-.035em;margin:.2rem 0 .5rem}
-body #new-leaf [data-panel="leaf-home"] #leaf-clock{font-size:.8rem;color:#765259}
-body #new-leaf [data-panel="leaf-home"] .leaf-home-ribbon{width:clamp(4rem,12vw,9rem);aspect-ratio:4/5;border-radius:.18rem;border:6px solid #fff9ef;transform:rotate(5deg);box-shadow:3px 5px 9px #6f38383f}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-side{background:#f9d9eb;border-color:#e8b7d5;border-radius:.35rem .85rem .85rem .35rem;box-shadow:3px 4px 0 #f1cce2;padding:.8rem}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-resident{background:#fff3fb;border-color:#e9b8d5}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-tabs details>summary{background:#fcebf5;color:#973b70;border-color:#e4b0d0}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-subnav button{background:#fff7fc;color:#863761;border-color:#efd6e5;white-space:normal}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-subnav button.active{background:#a53c78;color:#fff5fc;border-color:#a53c78}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-main{background:#fffafd;border:1px solid #edcde2;border-radius:.35rem .7rem .7rem .35rem;box-shadow:4px 5px 0 #f5e0ec,7px 8px 0 #edcce1;padding:clamp(.9rem,2.5vw,1.8rem)}
+body #new-leaf:has([data-panel="leaf-home"]:not([hidden])) .leaf-paper-top{background:transparent;color:#a55a87;border-color:#edc4df;padding:.1rem 0 .65rem}
+body #new-leaf [data-panel="leaf-home"]{color:#743751;--home-border:#efd1e3}
+body #new-leaf [data-panel="leaf-home"] .leaf-welcome{min-height:13rem;display:flex;gap:1rem;padding:clamp(1.15rem,3vw,2rem);background:repeating-linear-gradient(90deg,#e9add13d 0 1px,transparent 1px 18px),linear-gradient(125deg,#f7cde4,#fce5f2);border:1px solid #ecb9d8;border-radius:.4rem .75rem .75rem .4rem}
+body #new-leaf [data-panel="leaf-home"] .leaf-welcome-letter{position:relative;flex:1 1 auto;max-width:75%;background:#fff7fc;box-shadow:3px 4px 0 #dfabd0,0 8px 18px #a24d8521;border:1px solid #efc8df;border-radius:.15rem;padding:1.2rem clamp(.8rem,3vw,1.7rem)}
+body #new-leaf [data-panel="leaf-home"] .leaf-welcome-letter:before{content:"A LETTER TO MY FUTURE SELF";display:block;margin-bottom:.5rem;color:#aa668d;letter-spacing:.15em;font:700 .65rem/1.4 system-ui,sans-serif}
+body #new-leaf [data-panel="leaf-home"] .leaf-welcome-letter:after{content:"";position:absolute;top:-.48rem;left:40%;width:3.5rem;height:1.12rem;background:#eeb4d9b3;transform:rotate(-5deg);pointer-events:none}
+body #new-leaf [data-panel="leaf-home"] #leaf-greeting{font:italic clamp(1.3rem,2.5vw,2.35rem)/1.1 Georgia,serif;color:#b45b8b}
+body #new-leaf [data-panel="leaf-home"] #leaf-greeting-name{font:400 clamp(1.8rem,4vw,3.4rem)/1.07 Georgia,serif;color:#973b70;letter-spacing:-.035em;margin:.2rem 0 .5rem}
+body #new-leaf [data-panel="leaf-home"] #leaf-clock{font-size:.8rem;color:#955980}
+body #new-leaf [data-panel="leaf-home"] .leaf-home-ribbon{width:clamp(4rem,12vw,9rem);aspect-ratio:4/5;border-radius:.18rem;border:6px solid #fff6fc;transform:rotate(5deg);box-shadow:3px 5px 9px #a24b803f}
 body #new-leaf [data-panel="leaf-home"] .leaf-home-sticker{display:none}
 body #new-leaf [data-panel="leaf-home"] .leaf-quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:1.2rem 0;gap:.45rem}
-body #new-leaf [data-panel="leaf-home"] .leaf-quick:before{content:"A LITTLE SOMETHING TO DO";grid-column:1/-1;font:700 .68rem/1.3 system-ui,sans-serif;letter-spacing:.15em;color:#98606c}
-body #new-leaf [data-panel="leaf-home"] .leaf-quick button{background:#fff8ed;color:#742f45;border:1px solid #dcc0ae;border-radius:.35rem;padding:.65rem .3rem;font:600 .83rem/1.2 system-ui,sans-serif;min-width:0;box-shadow:0 2px 0 #eddbcc}
-body #new-leaf [data-panel="leaf-home"] .leaf-quick button:first-child{background:#782e43;color:#fff7e6;border-color:#782e43}
+body #new-leaf [data-panel="leaf-home"] .leaf-quick:before{content:"A LITTLE SOMETHING TO DO";grid-column:1/-1;font:700 .68rem/1.3 system-ui,sans-serif;letter-spacing:.15em;color:#a75d88}
+body #new-leaf [data-panel="leaf-home"] .leaf-quick button{background:#fff3fb;color:#9d3f77;border:1px solid #e9b9d6;border-radius:.35rem;padding:.65rem .3rem;font:600 .83rem/1.2 system-ui,sans-serif;min-width:0;box-shadow:0 2px 0 #f2d7e9}
+body #new-leaf [data-panel="leaf-home"] .leaf-quick button:first-child{background:#a53c78;color:#fff2fc;border-color:#a53c78}
 body #new-leaf [data-panel="leaf-home"] .leaf-home-grid{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);align-items:start;gap:1rem}
-body #new-leaf [data-panel="leaf-home"] .leaf-home-grid .leaf-card{background:#fffaf2;border:1px solid #e6cdb9;border-radius:.35rem .65rem .65rem .35rem;height:auto;box-shadow:3px 4px 0 #efdecb;padding:1rem}
-body #new-leaf [data-panel="leaf-home"] .leaf-card h4,body #new-leaf [data-panel="leaf-home"] .leaf-home-workspace-title h4{font:italic 1.42rem/1.2 Georgia,serif;color:#792e46}
-body #new-leaf [data-panel="leaf-home"] .leaf-home-schedule .leaf-titleline{color:#792e46;border-bottom:1px dashed #dec2b0;padding-bottom:.35rem}
-body #new-leaf [data-panel="leaf-home"] .leaf-checklist{background:repeating-linear-gradient(#fffaf2 0 30px,#ecdccc 31px,#fffaf2 32px)}
-body #new-leaf [data-panel="leaf-home"] .leaf-checklist button,body #new-leaf [data-panel="leaf-home"] .leaf-water button{background:#792e46;color:#fff8ed;border-color:#792e46;box-shadow:none}
-body #new-leaf [data-panel="leaf-home"] .leaf-home-workspace-title{border-bottom:1px dashed #dcbda9;margin-top:1.9rem}
+body #new-leaf [data-panel="leaf-home"] .leaf-home-grid .leaf-card{background:#fff7fc;border:1px solid #edc8df;border-radius:.35rem .65rem .65rem .35rem;height:auto;box-shadow:3px 4px 0 #f5dced;padding:1rem}
+body #new-leaf [data-panel="leaf-home"] .leaf-card h4,body #new-leaf [data-panel="leaf-home"] .leaf-home-workspace-title h4{font:italic 1.42rem/1.2 Georgia,serif;color:#a03e76}
+body #new-leaf [data-panel="leaf-home"] .leaf-home-schedule .leaf-titleline{color:#a03e76;border-bottom:1px dashed #eac0d9;padding-bottom:.35rem}
+body #new-leaf [data-panel="leaf-home"] .leaf-checklist{background:repeating-linear-gradient(#fff7fc 0 30px,#f2dceb 31px,#fff7fc 32px)}
+body #new-leaf [data-panel="leaf-home"] .leaf-checklist button,body #new-leaf [data-panel="leaf-home"] .leaf-water button{background:#a03e76;color:#fff3fb;border-color:#a03e76;box-shadow:none}
+body #new-leaf [data-panel="leaf-home"] .leaf-home-workspace-title{border-bottom:1px dashed #e7b9d6;margin-top:1.9rem}
 body #new-leaf #leaf-home-folders{grid-template-columns:repeat(auto-fit,minmax(min(100%,7.7rem),1fr));gap:.8rem;padding:.4rem 0}
-body #new-leaf #leaf-home-folders .leaf-folder{color:#702d43!important;font:600 .88rem/1.3 system-ui,sans-serif;background:#fff7ed!important;border:1px solid #e8d0bc!important;border-radius:.35rem;box-shadow:0 3px 0 #efe2d2!important;padding:.55rem}
-body #new-leaf [data-panel="leaf-home"] .leaf-water{max-width:none;background:#fbf0e3;border:1px solid #dfc6b4;border-radius:.4rem;box-shadow:3px 4px 0 #ecdbc8}
-body #new-leaf [data-panel="leaf-home"] .leaf-water button:not([data-water="1"]),body #new-leaf [data-panel="leaf-home"] .leaf-home-workspace-title button{background:#fff9ef;color:#702d43;border-color:#d6b9a8}
+body #new-leaf #leaf-home-folders .leaf-folder{color:#973b70!important;font:600 .88rem/1.3 system-ui,sans-serif;background:#fff5fb!important;border:1px solid #efd0e3!important;border-radius:.35rem;box-shadow:0 3px 0 #f5e0ee!important;padding:.55rem}
+body #new-leaf [data-panel="leaf-home"] .leaf-water{max-width:none;background:#fceaf5;border:1px solid #ecc6dd;border-radius:.4rem;box-shadow:3px 4px 0 #f2d6e9}
+body #new-leaf [data-panel="leaf-home"] .leaf-water button:not([data-water="1"]),body #new-leaf [data-panel="leaf-home"] .leaf-home-workspace-title button{background:#fff6fc;color:#973b70;border-color:#e6b4d2}
 body #new-leaf [data-panel="leaf-home"] :is(button,input,textarea,select){font-family:system-ui,sans-serif}
 body #new-leaf [data-panel="leaf-home"] button:hover{filter:brightness(.96)}
 @media(max-width:850px){
@@ -74,6 +74,14 @@ body #new-leaf #leaf-home-folders{grid-template-columns:repeat(2,minmax(0,1fr))}
 body #new-leaf [data-panel="leaf-home"] .leaf-home-workspace-title{align-items:start;gap:.5rem}
 body #new-leaf [data-panel="leaf-home"] .leaf-home-workspace-title button{max-width:50%;font-size:.72rem}
 }
+
+/* Keep the rest of the planner pink too; leave user-selected folder prints and photos intact. */
+body #new-leaf:not(:has([data-panel="leaf-home"]:not([hidden]))) .leaf-cover{background:linear-gradient(115deg,#f5c3df,#fbe0f0);border-color:#e6b2d2;color:#913d6b}
+body #new-leaf:not(:has([data-panel="leaf-home"]:not([hidden]))) .leaf-cover h2{color:#983b70;text-shadow:none}
+body #new-leaf:not(:has([data-panel="leaf-home"]:not([hidden]))) .leaf-cover h2 span{color:#b65c92}
+body #new-leaf:not(:has([data-panel="leaf-home"]:not([hidden]))) .leaf-cover p{color:#99517d}
+body #new-leaf:not(:has([data-panel="leaf-home"]:not([hidden]))) .leaf-cover-seal{color:#a94c83;border-color:#ce8cb8;background:#fff0fa}
+body #planner-app>.move-note{background:#fff4fb;border-color:#edc9df;color:#91446e}
 </style></head>
 <body><header class="private-masthead"><div class="private-brand"><span aria-hidden="true">♡</span> MY NEW LEAF <small>2027 EDITION</small></div><div class="private-tag">PERSONAL EDITION <button type="button" id="planner-lock" hidden>Lock</button></div></header>
 <main><section id="planner-access" class="move-note" aria-live="polite"><h2>My New Leaf ♡</h2><p id="planner-access-message">Enter your access code to continue.</p><form id="planner-code-form"><label>Access code <input id="planner-code" type="password" inputmode="numeric" maxlength="4" minlength="4" pattern="[0-9]{4}" required autocomplete="off"></label><button type="submit">Unlock</button></form><p id="planner-auth-links" hidden><a href="https://mlenamcintosh-png.github.io/fawn-notes/#my-space" id="planner-sign-in">Sign into Fawn Notes</a> · <button id="planner-retry" type="button">Check again</button></p><p>Your access code and owner account are required by the planner interface. The publicly hosted website contains no personal entries; your entries stay in your browser.</p></section><div id="planner-app" hidden><details class="move-note"><summary>Moving from Fawn Notes?</summary><p>When you sign in with the same Fawn Notes Resident ID in the same browser, your existing My New Leaf entries will open here automatically. You can also restore your original planner backup from Settings. Keep backup files private.</p><p>Study desk records and Google Calendar settings use the same browser storage as the original website. They remain on that device; they do not upload to GitHub.</p></details>
